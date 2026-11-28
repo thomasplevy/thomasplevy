@@ -12,9 +12,9 @@ For more information about me check out [tomweights.com](https://tomweights.com)
 
 <!--START_COFFEE_WIDGET-->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/coffee-dark.svg?t=1795816839518" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/coffee-light.svg?t=1795816839518" />
-  <img alt="Most recent cup: BREW-5280, Passion House Coffee Peru Washed Milly Grace Amazonas, San Iganacio, Cajamarca, v60, 18g · 297g · 208°F, Nov 27, 2026, 10:50 AM" src="./assets/coffee-light.svg?t=1795816839518" width="600" height="136" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/coffee-dark.svg?t=1795899494265" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/coffee-light.svg?t=1795899494265" />
+  <img alt="Most recent cup: BREW-5281, Passion House Coffee Peru Washed Milly Grace Amazonas, San Iganacio, Cajamarca, v60, 18.5g · 296g · 208°F, Nov 28, 2026, 8:33 AM" src="./assets/coffee-light.svg?t=1795899494265" width="600" height="136" />
 </picture>
 <!--END_COFFEE_WIDGET-->
 

@@ -12,9 +12,9 @@ For more information about me check out [tomweights.com](https://tomweights.com)
 
 <!--START_COFFEE_WIDGET-->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/coffee-dark.svg?t=1796097281976" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/coffee-light.svg?t=1796097281976" />
-  <img alt="Most recent cup: BREW-5286, Onyx Colombia Red Honey Aponte Village Nariño, Chemex, 20g · 330g · 208°F, Nov 30, 2026, 2:15 PM" src="./assets/coffee-light.svg?t=1796097281976" width="600" height="136" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/coffee-dark.svg?t=1796146332419" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/coffee-light.svg?t=1796146332419" />
+  <img alt="Most recent cup: BREW-5287, Onyx Colombia Red Honey Aponte Village Nariño, Aeropress, 18g · 297g · 208°F, Dec 1, 2026, 8:01 AM" src="./assets/coffee-light.svg?t=1796146332419" width="600" height="136" />
 </picture>
 <!--END_COFFEE_WIDGET-->
 

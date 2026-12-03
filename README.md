@@ -12,9 +12,9 @@ For more information about me check out [tomweights.com](https://tomweights.com)
 
 <!--START_COFFEE_WIDGET-->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/coffee-dark.svg?t=1796232692263" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/coffee-light.svg?t=1796232692263" />
-  <img alt="Most recent shot: SHOT-1804, Onyx Coffee Lab Ethiopia Washed Anderacha Gera, Limu, Espresso, 21.9g · 56g · 208°F, Dec 2, 2026" src="./assets/coffee-light.svg?t=1796232692263" width="600" height="136" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/coffee-dark.svg?t=1796313279593" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/coffee-light.svg?t=1796313279593" />
+  <img alt="Most recent cup: BREW-5290, Onyx Coffee Lab Kenya Washed Kiamwangi AA Nyeri, Aeropress, 18g · 297g · 208°F, Dec 3, 2026, 7:26 AM" src="./assets/coffee-light.svg?t=1796313279593" width="600" height="136" />
 </picture>
 <!--END_COFFEE_WIDGET-->
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="136" viewBox="0 0 600 136" role="img" aria-label="Most recent cup: Onyx Coffee Lab Kenya Washed Kiamwangi AA Nyeri">
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="136" viewBox="0 0 600 136" role="img" aria-label="Most recent cup: Onyx Coffee Lab India Washed Chikmagalur Ginimao Estate">
   <!-- Icon based on Tabler Icons "coffee" by Paweł Kuna. MIT License. https://github.com/tabler/tabler-icons Copyright (c) 2020-2026 Paweł Kuna. -->
-  <title>Most recent cup: Onyx Coffee Lab Kenya Washed Kiamwangi AA Nyeri</title>
+  <title>Most recent cup: Onyx Coffee Lab India Washed Chikmagalur Ginimao Estate</title>
   <rect x="0.75" y="0.75" width="598.5" height="134.5" rx="12" fill="#0d1117" stroke="#30363d" />
   
     <g fill="none" stroke="#e6edf3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="translate(498 24) scale(3.5)">
@@ -15,8 +15,8 @@
     </g>
   
   <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
-    <text x="28" y="35" fill="#8b949e" font-size="12">Most recent cup  ·  BREW-5291  ·  Dec 5, 2026, 9:17 AM</text>
-    <text fill="#e6edf3" font-size="15" font-weight="600"><tspan x="28" y="63">Onyx Coffee Lab Kenya Washed Kiamwangi AA</tspan><tspan x="28" y="83">Nyeri</tspan></text>
-    <text x="28" y="109" fill="#e3b77b" font-size="13">v60  ·  22.9g · 366.4g · 208°F</text>
+    <text x="28" y="35" fill="#8b949e" font-size="12">Most recent cup  ·  BREW-5292  ·  Dec 6, 2026, 9:10 AM</text>
+    <text fill="#e6edf3" font-size="15" font-weight="600"><tspan x="28" y="63">Onyx Coffee Lab India Washed Chikmagalur</tspan><tspan x="28" y="83">Ginimao Estate</tspan></text>
+    <text x="28" y="109" fill="#e3b77b" font-size="13">v60  ·  18.1g · 298.7g · 208°F</text>
   </g>
 </svg>

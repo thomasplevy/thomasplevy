@@ -12,9 +12,9 @@ For more information about me check out [tomweights.com](https://tomweights.com)
 
 <!--START_COFFEE_WIDGET-->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/coffee-dark.svg?t=1797057321457" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/coffee-light.svg?t=1797057321457" />
-  <img alt="Most recent cup: BREW-5303, Onyx Coffee Lab Costa Rica Natural Las Lajas Central Valley, Aeropress, 18g · 297g · 208°F, Dec 11, 2026, 3:02 PM" src="./assets/coffee-light.svg?t=1797057321457" width="600" height="136" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/coffee-dark.svg?t=1797090045737" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/coffee-light.svg?t=1797090045737" />
+  <img alt="Most recent cup: BREW-5304, Passion House Coffee Peru Washed Milly Grace Amazonas, San Iganacio, Cajamarca, Chemex, 20.1g · 331.7g · 208°F, Dec 12, 2026, 7:04 AM" src="./assets/coffee-light.svg?t=1797090045737" width="600" height="136" />
 </picture>
 <!--END_COFFEE_WIDGET-->
 

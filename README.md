@@ -12,9 +12,9 @@ For more information about me check out [tomweights.com](https://tomweights.com)
 
 <!--START_COFFEE_WIDGET-->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/coffee-dark.svg?t=1797138902923" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/coffee-light.svg?t=1797138902923" />
-  <img alt="Most recent cup: BREW-5305, Passion House Coffee Peru Washed Milly Grace Amazonas, San Iganacio, Cajamarca, Aeropress, 17.9g · 295.4g · 208°F, Dec 12, 2026, 2:28 PM" src="./assets/coffee-light.svg?t=1797138902923" width="600" height="136" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/coffee-dark.svg?t=1797263479216" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/coffee-light.svg?t=1797263479216" />
+  <img alt="Most recent cup: BREW-5306, Onyx Coffee Lab Ethiopia Washed Bishan Wate Guji, Aeropress, 18g · 297g · 208°F, Dec 14, 2026, 7:07 AM" src="./assets/coffee-light.svg?t=1797263479216" width="600" height="136" />
 </picture>
 <!--END_COFFEE_WIDGET-->
 

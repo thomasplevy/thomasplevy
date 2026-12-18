@@ -12,9 +12,9 @@ For more information about me check out [tomweights.com](https://tomweights.com)
 
 <!--START_COFFEE_WIDGET-->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/coffee-dark.svg?t=1797617392884" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/coffee-light.svg?t=1797617392884" />
-  <img alt="Most recent cup: BREW-5318, Onyx Coffee Lab Ethiopia Anaerobic Natural Biloya Yirgacheffe, Kochere, Orea v4 (Apex bottom), 18.1g · 298.7g · 208°F, Dec 18, 2026, 10:03 AM" src="./assets/coffee-light.svg?t=1797617392884" width="600" height="136" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/coffee-dark.svg?t=1797631450904" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/coffee-light.svg?t=1797631450904" />
+  <img alt="Most recent cup: BREW-5319, Onyx Coffee Lab Ethiopia Anaerobic Natural Biloya Yirgacheffe, Kochere, Orea v4 (Apex bottom), 20.1g · 331.7g · 208°F, Dec 18, 2026, 2:04 PM" src="./assets/coffee-light.svg?t=1797631450904" width="600" height="136" />
 </picture>
 <!--END_COFFEE_WIDGET-->
 

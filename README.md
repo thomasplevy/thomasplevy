@@ -12,9 +12,9 @@ For more information about me check out [tomweights.com](https://tomweights.com)
 
 <!--START_COFFEE_WIDGET-->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/coffee-dark.svg?t=1797909722296" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/coffee-light.svg?t=1797909722296" />
-  <img alt="Most recent cup: BREW-5324, Onyx Coffee Lab Colombia Red Honey Gerson Zambrano Huila, v60, 20.1g · 331.7g · 208°F, Dec 21, 2026, 3:05 PM" src="./assets/coffee-light.svg?t=1797909722296" width="600" height="136" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/coffee-dark.svg?t=1797969353109" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/coffee-light.svg?t=1797969353109" />
+  <img alt="Most recent cup: BREW-5326, Onyx Coffee Lab Colombia Red Honey Gerson Zambrano Huila, v60, 19.6g · 323.4g · 208°F, Dec 22, 2026, 10:23 AM" src="./assets/coffee-light.svg?t=1797969353109" width="600" height="136" />
 </picture>
 <!--END_COFFEE_WIDGET-->
 

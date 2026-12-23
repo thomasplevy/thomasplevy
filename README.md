@@ -12,9 +12,9 @@ For more information about me check out [tomweights.com](https://tomweights.com)
 
 <!--START_COFFEE_WIDGET-->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/coffee-dark.svg?t=1797993079395" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/coffee-light.svg?t=1797993079395" />
-  <img alt="Most recent cup: BREW-5327, Onyx Coffee Lab Kenya Natural Thunguri Mukurewe-ini, Nyeri County, Orea v4 (Apex bottom), 18.1g · 298.7g · 208°F, Dec 22, 2026, 2:14 PM" src="./assets/coffee-light.svg?t=1797993079395" width="600" height="136" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/coffee-dark.svg?t=1798054664366" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/coffee-light.svg?t=1798054664366" />
+  <img alt="Most recent shot: SHOT-1807, Passion House Coffee Peru Washed Milly Grace Amazonas, San Iganacio, Cajamarca, Espresso, 21.9g · 50.7g · 206°F, Dec 23, 2026" src="./assets/coffee-light.svg?t=1798054664366" width="600" height="136" />
 </picture>
 <!--END_COFFEE_WIDGET-->
 

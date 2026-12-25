@@ -12,9 +12,9 @@ For more information about me check out [tomweights.com](https://tomweights.com)
 
 <!--START_COFFEE_WIDGET-->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/coffee-dark.svg?t=1798140775561" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/coffee-light.svg?t=1798140775561" />
-  <img alt="Most recent cup: Onyx Coffee Lab El Salvador Red Honey Santa Rosa Chalatenango, v60, 20.1g · 331.7g · 208°F, Dec 24, 2026, 12:32 PM" src="./assets/coffee-light.svg?t=1798140775561" width="600" height="136" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/coffee-dark.svg?t=1798166281013" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/coffee-light.svg?t=1798166281013" />
+  <img alt="Most recent cup: BREW-5331, Onyx Coffee Lab El Salvador Red Honey Santa Rosa Chalatenango, v60, 20.1g · 331.7g · 208°F, Dec 24, 2026, 12:32 PM" src="./assets/coffee-light.svg?t=1798166281013" width="600" height="136" />
 </picture>
 <!--END_COFFEE_WIDGET-->
 

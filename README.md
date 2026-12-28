@@ -12,9 +12,9 @@ For more information about me check out [tomweights.com](https://tomweights.com)
 
 <!--START_COFFEE_WIDGET-->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/coffee-dark.svg?t=1798396172235" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/coffee-light.svg?t=1798396172235" />
-  <img alt="Most recent cup: BREW-5336, Onyx Coffee Lab Panama Washed Chevas Gesha Boquette, Chemex, 23.5g · 387.8g · 208°F, Dec 27, 2026, 7:24 AM" src="./assets/coffee-light.svg?t=1798396172235" width="600" height="136" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/coffee-dark.svg?t=1798500260189" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/coffee-light.svg?t=1798500260189" />
+  <img alt="Most recent shot: SHOT-1810, Onyx Coffee Lab Mexico Washed Mazateca Mujeres Sierra Mazateca, Oaxaca, Espresso, 22.1g · 65.9g · 210°F, Dec 28, 2026" src="./assets/coffee-light.svg?t=1798500260189" width="600" height="136" />
 </picture>
 <!--END_COFFEE_WIDGET-->
 

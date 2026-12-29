@@ -12,9 +12,9 @@ For more information about me check out [tomweights.com](https://tomweights.com)
 
 <!--START_COFFEE_WIDGET-->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/coffee-dark.svg?t=1798500260189" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/coffee-light.svg?t=1798500260189" />
-  <img alt="Most recent shot: SHOT-1810, Onyx Coffee Lab Mexico Washed Mazateca Mujeres Sierra Mazateca, Oaxaca, Espresso, 22.1g · 65.9g · 210°F, Dec 28, 2026" src="./assets/coffee-light.svg?t=1798500260189" width="600" height="136" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/coffee-dark.svg?t=1798577331196" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/coffee-light.svg?t=1798577331196" />
+  <img alt="Most recent cup: BREW-5339, Onyx Coffee Lab Colombia Natural Las Moras Huila, Orea v4 (Apex bottom), 18g · 297g · 208°F, Dec 29, 2026, 7:29 AM" src="./assets/coffee-light.svg?t=1798577331196" width="600" height="136" />
 </picture>
 <!--END_COFFEE_WIDGET-->
 

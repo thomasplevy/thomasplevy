@@ -12,9 +12,9 @@ For more information about me check out [tomweights.com](https://tomweights.com)
 
 <!--START_COFFEE_WIDGET-->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/coffee-dark.svg?t=1798577331196" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/coffee-light.svg?t=1798577331196" />
-  <img alt="Most recent cup: BREW-5339, Onyx Coffee Lab Colombia Natural Las Moras Huila, Orea v4 (Apex bottom), 18g · 297g · 208°F, Dec 29, 2026, 7:29 AM" src="./assets/coffee-light.svg?t=1798577331196" width="600" height="136" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/coffee-dark.svg?t=1798661808055" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/coffee-light.svg?t=1798661808055" />
+  <img alt="Most recent cup: BREW-5341, Onyx Coffee Lab Colombia Natural Las Moras Huila, Orea v4 (Apex bottom), 18g · 297g · 208°F, Dec 30, 2026, 11:16 AM" src="./assets/coffee-light.svg?t=1798661808055" width="600" height="136" />
 </picture>
 <!--END_COFFEE_WIDGET-->
 
